@@ -1,0 +1,13 @@
+name: NickStore
+version: 0.1.21-BETA-hotfix
+main: com.example.nickstore.NickStore
+api-version: '26.4'
+description: Tienda de Nick plugin 26.4.1
+depend:
+  - AlansTouch
+
+commands:
+  tienda:
+    description: Abre la tienda de productos y servicios Mágicos de Nick
+    usage: /tienda
+    aliases: [nickstore, magicshop]
